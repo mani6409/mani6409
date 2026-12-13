@@ -2,12 +2,18 @@
   <img src="assets/banner.svg" alt="Mani Kumar — full-stack developer" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/mani6409"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4A55E8&center=true&vCenter=true&width=720&lines=Full-stack+developer+%E2%80%94+database+to+pixel;Building+SSB+Academy+on+Next.js+%2B+Supabase;Open+source%3A+OpenMRS+%C2%B7+CARE+%C2%B7+DBpedia+%C2%B7+Krkn;Search+engines%2C+interpreters+%26+diff+algorithms" alt="Typing headline" /></a>
+</p>
+
 <table>
 <tr>
 <td width="36%" align="center" valign="middle">
   <img src="assets/avatar.png" alt="Mani Kumar" width="240" />
   <br/>
   <a href="https://github.com/mani6409?tab=followers"><img src="https://img.shields.io/github/followers/mani6409?label=Follow&style=for-the-badge&color=4a55e8&logo=github" alt="Follow mani6409" /></a>
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=mani6409&label=Profile%20views&color=4a55e8&style=for-the-badge" alt="Profile views" />
 </td>
 <td width="64%" valign="middle">
 
@@ -105,11 +111,36 @@ academies and a platform team. What I built:
 
 ## 🌱 Open source
 
-Merged contributions to:
+<!-- OSS:START -->
+**45 merged** and **15 open** pull requests across **9 organisations**.
 
-- **[TravellersMeet/travellers](https://github.com/TravellersMeet/travellers)**: 11 merged PRs, including an AI travel widget with dark mode, a redesigned auth flow and UI refinements
-- **[gaurav-vv/EliteCadet-ssb](https://github.com/gaurav-vv/EliteCadet-ssb)**: the SSB Academy platform, from the RBAC foundation onwards
-- **[Yugenjr/College_Companion](https://github.com/Yugenjr/College_Companion)**: a theme toggle
+<p>
+  <a href="https://github.com/gaurav-vv"><img src="https://img.shields.io/badge/gaurav--vv-22%20merged-8957e5?style=flat-square&logo=github" alt="gaurav-vv: 22 merged" /></a>
+  <a href="https://github.com/TravellersMeet"><img src="https://img.shields.io/badge/TravellersMeet-11%20merged-8957e5?style=flat-square&logo=github" alt="TravellersMeet: 11 merged" /></a>
+  <a href="https://github.com/krkn-chaos"><img src="https://img.shields.io/badge/krkn--chaos-6%20merged%20%C2%B7%203%20open-8957e5?style=flat-square&logo=github" alt="krkn-chaos: 6 merged · 3 open" /></a>
+  <a href="https://github.com/openmrs"><img src="https://img.shields.io/badge/openmrs-3%20merged%20%C2%B7%203%20open-8957e5?style=flat-square&logo=github" alt="openmrs: 3 merged · 3 open" /></a>
+  <a href="https://github.com/ohcnetwork"><img src="https://img.shields.io/badge/ohcnetwork-2%20merged%20%C2%B7%202%20open-8957e5?style=flat-square&logo=github" alt="ohcnetwork: 2 merged · 2 open" /></a>
+  <a href="https://github.com/Yugenjr"><img src="https://img.shields.io/badge/Yugenjr-1%20merged%20%C2%B7%201%20open-8957e5?style=flat-square&logo=github" alt="Yugenjr: 1 merged · 1 open" /></a>
+  <a href="https://github.com/dbpedia"><img src="https://img.shields.io/badge/dbpedia-3%20open-2da44e?style=flat-square&logo=github" alt="dbpedia: 3 open" /></a>
+  <a href="https://github.com/brainglobe"><img src="https://img.shields.io/badge/brainglobe-2%20open-2da44e?style=flat-square&logo=github" alt="brainglobe: 2 open" /></a>
+  <a href="https://github.com/kubeedge"><img src="https://img.shields.io/badge/kubeedge-1%20open-2da44e?style=flat-square&logo=github" alt="kubeedge: 1 open" /></a>
+</p>
+
+| | Pull request | Repository | Date |
+|:-:|---|---|---|
+| 🟢 open | [(fix) O3-6480: Show Other and Unknown genders correctly in the appointments export and unscheduled table](https://github.com/openmrs/openmrs-esm-patient-management/pull/2964) | [openmrs/openmrs-esm-patient-management](https://github.com/openmrs/openmrs-esm-patient-management) | 2026-12-12 |
+| 🟢 open | [feat(cluster): add a status field for nodes, pods and containers](https://github.com/krkn-chaos/krkn-ai/pull/570) | [krkn-chaos/krkn-ai](https://github.com/krkn-chaos/krkn-ai) | 2026-11-30 |
+| 🟢 open | [docs/krkn-ai-config-sync: sync Krkn-AI config docs with current behaviour](https://github.com/krkn-chaos/website/pull/715) | [krkn-chaos/website](https://github.com/krkn-chaos/website) | 2026-11-27 |
+| 🟣 merged | [docs: match monitor guide and README CLI table to current behaviour](https://github.com/krkn-chaos/krkn-ai/pull/561) | [krkn-chaos/krkn-ai](https://github.com/krkn-chaos/krkn-ai) | 2026-11-25 |
+| 🟢 open | [(fix) O3-6360: Don't crash the queue table's visit start time column for entries without a visit](https://github.com/openmrs/openmrs-esm-patient-management/pull/2880) | [openmrs/openmrs-esm-patient-management](https://github.com/openmrs/openmrs-esm-patient-management) | 2026-11-18 |
+| 🟣 merged | [(fix) O3-6359: Show the queue table age the same way as the rest of O3](https://github.com/openmrs/openmrs-esm-patient-management/pull/2874) | [openmrs/openmrs-esm-patient-management](https://github.com/openmrs/openmrs-esm-patient-management) | 2026-11-27 |
+| 🟢 open | [(fix) O3-6358: Show the appointment form workload for every day of the month](https://github.com/openmrs/openmrs-esm-patient-management/pull/2873) | [openmrs/openmrs-esm-patient-management](https://github.com/openmrs/openmrs-esm-patient-management) | 2026-11-14 |
+| 🟣 merged | [fix(config): reject non-positive health check timeout and interval](https://github.com/krkn-chaos/krkn-ai/pull/555) | [krkn-chaos/krkn-ai](https://github.com/krkn-chaos/krkn-ai) | 2026-11-18 |
+| 🟣 merged | [(fix) Fix pluralization and spacing in the encounter search description](https://github.com/openmrs/openmrs-esm-cohortbuilder-app/pull/800) | [openmrs/openmrs-esm-cohortbuilder-app](https://github.com/openmrs/openmrs-esm-cohortbuilder-app) | 2026-11-13 |
+| 🟣 merged | [Block deleting a location that has patients assigned to it](https://github.com/ohcnetwork/care/pull/3844) | [ohcnetwork/care](https://github.com/ohcnetwork/care) | 2026-12-01 |
+
+<sub>Updated automatically every day. [All my pull requests →](https://github.com/pulls?q=is%3Apr+author%3Amani6409+-user%3Amani6409)</sub>
+<!-- OSS:END -->
 
 ---
 
