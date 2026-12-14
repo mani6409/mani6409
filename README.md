@@ -112,14 +112,14 @@ academies and a platform team. What I built:
 ## 🌱 Open source
 
 <!-- OSS:START -->
-**45 merged** and **15 open** pull requests across **9 organisations**.
+**47 merged** and **14 open** pull requests across **9 organisations**.
 
 <p>
   <a href="https://github.com/gaurav-vv"><img src="https://img.shields.io/badge/gaurav--vv-22%20merged-8957e5?style=flat-square&logo=github" alt="gaurav-vv: 22 merged" /></a>
   <a href="https://github.com/TravellersMeet"><img src="https://img.shields.io/badge/TravellersMeet-11%20merged-8957e5?style=flat-square&logo=github" alt="TravellersMeet: 11 merged" /></a>
   <a href="https://github.com/krkn-chaos"><img src="https://img.shields.io/badge/krkn--chaos-6%20merged%20%C2%B7%203%20open-8957e5?style=flat-square&logo=github" alt="krkn-chaos: 6 merged · 3 open" /></a>
-  <a href="https://github.com/openmrs"><img src="https://img.shields.io/badge/openmrs-3%20merged%20%C2%B7%203%20open-8957e5?style=flat-square&logo=github" alt="openmrs: 3 merged · 3 open" /></a>
-  <a href="https://github.com/ohcnetwork"><img src="https://img.shields.io/badge/ohcnetwork-2%20merged%20%C2%B7%202%20open-8957e5?style=flat-square&logo=github" alt="ohcnetwork: 2 merged · 2 open" /></a>
+  <a href="https://github.com/ohcnetwork"><img src="https://img.shields.io/badge/ohcnetwork-4%20merged-8957e5?style=flat-square&logo=github" alt="ohcnetwork: 4 merged" /></a>
+  <a href="https://github.com/openmrs"><img src="https://img.shields.io/badge/openmrs-3%20merged%20%C2%B7%204%20open-8957e5?style=flat-square&logo=github" alt="openmrs: 3 merged · 4 open" /></a>
   <a href="https://github.com/Yugenjr"><img src="https://img.shields.io/badge/Yugenjr-1%20merged%20%C2%B7%201%20open-8957e5?style=flat-square&logo=github" alt="Yugenjr: 1 merged · 1 open" /></a>
   <a href="https://github.com/dbpedia"><img src="https://img.shields.io/badge/dbpedia-3%20open-2da44e?style=flat-square&logo=github" alt="dbpedia: 3 open" /></a>
   <a href="https://github.com/brainglobe"><img src="https://img.shields.io/badge/brainglobe-2%20open-2da44e?style=flat-square&logo=github" alt="brainglobe: 2 open" /></a>
@@ -128,6 +128,7 @@ academies and a platform team. What I built:
 
 | | Pull request | Repository | Date |
 |:-:|---|---|---|
+| 🟢 open | [(fix) O3-6483: Clear the selected queue when the location changes in the Add queue room form](https://github.com/openmrs/openmrs-esm-patient-management/pull/2965) | [openmrs/openmrs-esm-patient-management](https://github.com/openmrs/openmrs-esm-patient-management) | 2026-12-13 |
 | 🟢 open | [(fix) O3-6480: Show Other and Unknown genders correctly in the appointments export and unscheduled table](https://github.com/openmrs/openmrs-esm-patient-management/pull/2964) | [openmrs/openmrs-esm-patient-management](https://github.com/openmrs/openmrs-esm-patient-management) | 2026-12-12 |
 | 🟢 open | [feat(cluster): add a status field for nodes, pods and containers](https://github.com/krkn-chaos/krkn-ai/pull/570) | [krkn-chaos/krkn-ai](https://github.com/krkn-chaos/krkn-ai) | 2026-11-30 |
 | 🟢 open | [docs/krkn-ai-config-sync: sync Krkn-AI config docs with current behaviour](https://github.com/krkn-chaos/website/pull/715) | [krkn-chaos/website](https://github.com/krkn-chaos/website) | 2026-11-27 |
@@ -137,7 +138,6 @@ academies and a platform team. What I built:
 | 🟢 open | [(fix) O3-6358: Show the appointment form workload for every day of the month](https://github.com/openmrs/openmrs-esm-patient-management/pull/2873) | [openmrs/openmrs-esm-patient-management](https://github.com/openmrs/openmrs-esm-patient-management) | 2026-11-14 |
 | 🟣 merged | [fix(config): reject non-positive health check timeout and interval](https://github.com/krkn-chaos/krkn-ai/pull/555) | [krkn-chaos/krkn-ai](https://github.com/krkn-chaos/krkn-ai) | 2026-11-18 |
 | 🟣 merged | [(fix) Fix pluralization and spacing in the encounter search description](https://github.com/openmrs/openmrs-esm-cohortbuilder-app/pull/800) | [openmrs/openmrs-esm-cohortbuilder-app](https://github.com/openmrs/openmrs-esm-cohortbuilder-app) | 2026-11-13 |
-| 🟣 merged | [Block deleting a location that has patients assigned to it](https://github.com/ohcnetwork/care/pull/3844) | [ohcnetwork/care](https://github.com/ohcnetwork/care) | 2026-12-01 |
 
 <sub>Updated automatically every day. [All my pull requests →](https://github.com/pulls?q=is%3Apr+author%3Amani6409+-user%3Amani6409)</sub>
 <!-- OSS:END -->
