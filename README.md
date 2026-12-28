@@ -112,7 +112,7 @@ academies and a platform team. What I built:
 ## 🌱 Open source
 
 <!-- OSS:START -->
-**47 merged** and **15 open** pull requests across **9 organisations**.
+**47 merged** and **16 open** pull requests across **10 organisations**.
 
 <p>
   <a href="https://github.com/gaurav-vv"><img src="https://img.shields.io/badge/gaurav--vv-22%20merged%20%C2%B7%201%20open-8957e5?style=flat-square&logo=github" alt="gaurav-vv: 22 merged · 1 open" /></a>
@@ -123,11 +123,13 @@ academies and a platform team. What I built:
   <a href="https://github.com/Yugenjr"><img src="https://img.shields.io/badge/Yugenjr-1%20merged%20%C2%B7%201%20open-8957e5?style=flat-square&logo=github" alt="Yugenjr: 1 merged · 1 open" /></a>
   <a href="https://github.com/dbpedia"><img src="https://img.shields.io/badge/dbpedia-3%20open-2da44e?style=flat-square&logo=github" alt="dbpedia: 3 open" /></a>
   <a href="https://github.com/brainglobe"><img src="https://img.shields.io/badge/brainglobe-2%20open-2da44e?style=flat-square&logo=github" alt="brainglobe: 2 open" /></a>
+  <a href="https://github.com/istSOS"><img src="https://img.shields.io/badge/istSOS-1%20open-2da44e?style=flat-square&logo=github" alt="istSOS: 1 open" /></a>
   <a href="https://github.com/kubeedge"><img src="https://img.shields.io/badge/kubeedge-1%20open-2da44e?style=flat-square&logo=github" alt="kubeedge: 1 open" /></a>
 </p>
 
 | | Pull request | Repository | Date |
 |:-:|---|---|---|
+| 🟢 open | [Add GEOMETRY_DIMENSION env var to choose 2D or 3D geometries](https://github.com/istSOS/istSOS4/pull/332) | [istSOS/istSOS4](https://github.com/istSOS/istSOS4) | 2026-12-27 |
 | 🟢 open | [Field Manual redesign (T123) merged with main to 15 Nov](https://github.com/gaurav-vv/EliteCadet-ssb/pull/57) | [gaurav-vv/EliteCadet-ssb](https://github.com/gaurav-vv/EliteCadet-ssb) | 2026-12-25 |
 | 🟢 open | [(fix) O3-6483: Clear the selected queue when the location changes in the Add queue room form](https://github.com/openmrs/openmrs-esm-patient-management/pull/2965) | [openmrs/openmrs-esm-patient-management](https://github.com/openmrs/openmrs-esm-patient-management) | 2026-12-13 |
 | 🟢 open | [(fix) O3-6480: Show Other and Unknown genders correctly in the appointments export and unscheduled table](https://github.com/openmrs/openmrs-esm-patient-management/pull/2964) | [openmrs/openmrs-esm-patient-management](https://github.com/openmrs/openmrs-esm-patient-management) | 2026-12-12 |
@@ -137,7 +139,6 @@ academies and a platform team. What I built:
 | 🟢 open | [(fix) O3-6360: Don't crash the queue table's visit start time column for entries without a visit](https://github.com/openmrs/openmrs-esm-patient-management/pull/2880) | [openmrs/openmrs-esm-patient-management](https://github.com/openmrs/openmrs-esm-patient-management) | 2026-11-18 |
 | 🟣 merged | [(fix) O3-6359: Show the queue table age the same way as the rest of O3](https://github.com/openmrs/openmrs-esm-patient-management/pull/2874) | [openmrs/openmrs-esm-patient-management](https://github.com/openmrs/openmrs-esm-patient-management) | 2026-11-27 |
 | 🟢 open | [(fix) O3-6358: Show the appointment form workload for every day of the month](https://github.com/openmrs/openmrs-esm-patient-management/pull/2873) | [openmrs/openmrs-esm-patient-management](https://github.com/openmrs/openmrs-esm-patient-management) | 2026-11-14 |
-| 🟣 merged | [fix(config): reject non-positive health check timeout and interval](https://github.com/krkn-chaos/krkn-ai/pull/555) | [krkn-chaos/krkn-ai](https://github.com/krkn-chaos/krkn-ai) | 2026-11-18 |
 
 <sub>Updated automatically every day. [All my pull requests →](https://github.com/pulls?q=is%3Apr+author%3Amani6409+-user%3Amani6409)</sub>
 <!-- OSS:END -->
